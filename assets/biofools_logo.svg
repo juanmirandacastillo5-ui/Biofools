@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" role="img" aria-label="Biofools">
+  <g font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="700" font-size="72" fill="#3b82c4">
+    <text x="132" y="80" text-anchor="end">bio</text>
+    <text x="194" y="80" text-anchor="start">ools</text>
+  </g>
+  <!-- La "f": una "t" (naranja) con el gancho superior (azul) -->
+  <g fill="none" stroke-width="13">
+    <path d="M159 30 C159 15 168 12 184 14" stroke="#3b82c4" stroke-linecap="butt"/>
+    <line x1="159" y1="28" x2="159" y2="80" stroke="#f08c00"/>
+    <line x1="139" y1="43" x2="181" y2="43" stroke="#f08c00"/>
+  </g>
+</svg>
