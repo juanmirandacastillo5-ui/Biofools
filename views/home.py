@@ -9,7 +9,7 @@ st.markdown(
     "**Caja de herramientas para estudiantes, docentes e investigadores de bioquímica y biotecnología.** "
     "Cada herramienta explica para qué sirve, el fundamento científico y te deja calcular con tus propios datos."
 )
-st.caption("Biofools: *bio-fools* somos quienes la usamos y *bio-tools* son las herramientas. Mira bien la «f»: lleva una «t» dentro.")
+st.caption("Biotools for biofools"
 
 st.subheader("Herramientas disponibles")
 
